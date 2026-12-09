@@ -7,8 +7,6 @@
 🌱 I'm currently studying <br>
 👨‍💻 I'm Front-End developer <br>
 
-Save commit all day without electrysity <br>
-
 
 # 💻 Tech Stack:
 
